@@ -1,0 +1,5 @@
+Archetype,Classification Name,N,Key Representative Members,Dominant SHAP Drivers
+Archetype 0,Policy-Driven Transitioning (High Governance & Renewables),20,"AUT, BGR, CHE, CHL, DNK, ECU, ESP, EST...","Energy Growth (+), Fossil Share Growth (+), Renewables Share Growth (+)"
+Archetype 1,Economic-Growth Dominated (BRICS Vanguard & Developing),47,"ARG, AUS, AZE, BEL, BGD, BRA, CAN, CHN...","Energy Growth (+), Fossil Share Growth (+), Lagged GDP Growth (+)"
+Archetype 2,Resource-Dependent / Fossil-Heavy Emitters,8,"ARE, BLR, DZA, KWT, OMN, QAT, SAU, SGP","Energy Growth (+), Population Growth (+), GDP Growth (+)"
+Archetype 3,Volatile / Institutional Capacity Gaps,2,"IRQ, TKM","Energy Growth (+), Population Growth (+), Govt. Effectiveness (+)"
