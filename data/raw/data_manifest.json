@@ -1,0 +1,22 @@
+{
+  "owid\\owid-co2-codebook.csv": {
+    "sha256": "33b4f5e00efd58c7b83863f736beba1af4df946b43642b0400c3ec38648e0e8e",
+    "size_bytes": 24149
+  },
+  "owid\\owid-co2-data.csv": {
+    "sha256": "7f78e2b218ce4bb8c538bbec04fdc9a7982e8d40bff972e650df603899edd5f6",
+    "size_bytes": 14377942
+  },
+  "owid\\owid-energy-data.csv": {
+    "sha256": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+    "size_bytes": 9229369
+  },
+  "world_bank\\wb_indicators.csv": {
+    "sha256": "787d66809526ad32b136e53cd2687e4de0e5a89c1477e320bc044843b08311a6",
+    "size_bytes": 868581
+  },
+  "world_bank\\wgidataset_with_sourcedata-2025.xlsx": {
+    "sha256": "25a2f9eabb90b0092973392c0b31571aa58b691cc5786292e504b52f693e1eb8",
+    "size_bytes": 10423344
+  }
+}
