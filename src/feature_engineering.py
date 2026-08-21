@@ -28,12 +28,17 @@ def compute_kaya_components(df: pd.DataFrame) -> pd.DataFrame:
     df["e"] = df["primary_energy_consumption"] / df["gdp"].replace(0, np.nan)
     df["f"] = df["co2"] / df["primary_energy_consumption"].replace(0, np.nan)
     
-    # Compute log values
-    df["log_C"] = np.log(df["co2"].clip(lower=1e-5))
-    df["log_P"] = np.log(df["population"].clip(lower=1e-5))
-    df["log_g"] = np.log(df["g"].clip(lower=1e-5))
-    df["log_e"] = np.log(df["e"].clip(lower=1e-5))
-    df["log_f"] = np.log(df["f"].clip(lower=1e-5))
+    # Compute log values. The clip floor only needs to guard against true zeros/negatives
+    # (to avoid log(0) = -inf) -- it must NOT be large enough to bind on real data, or it
+    # silently flattens genuine variation. `e` (energy/GDP, raw $) is legitimately ~1e-9;
+    # a floor of 1e-5 (as in an earlier version of this function) clipped essentially
+    # every row to the same value and zeroed out all growth-rate variation in `e`.
+    EPS = 1e-12
+    df["log_C"] = np.log(df["co2"].clip(lower=EPS))
+    df["log_P"] = np.log(df["population"].clip(lower=EPS))
+    df["log_g"] = np.log(df["g"].clip(lower=EPS))
+    df["log_e"] = np.log(df["e"].clip(lower=EPS))
+    df["log_f"] = np.log(df["f"].clip(lower=EPS))
     
     return df
 
