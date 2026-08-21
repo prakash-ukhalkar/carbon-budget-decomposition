@@ -1,0 +1,7 @@
+check,outcome,result
+"Alt. control group (never-treated), unconditional PT",d_log_e,"consistent (ATT=-0.022, SE=0.014)"
+"Pre-trends joint test, unconditional PT",d_log_e,FAILS (p=0.0000)
+"Pre-trends joint test, unconditional PT",d_log_f,passes (p=0.2859)
+"Placebo randomization test, unconditional PT",d_log_e,24% of placebo draws as extreme as real ATT
+"Conditional PT (notyettreated), fixes pre-trends",d_log_e,"ATT=-0.0655, p=0.0759, pre-trend p=0.9758"
+"Conditional PT (nevertreated), fixes pre-trends",d_log_e,"ATT=-0.0825, p=0.1856, pre-trend p=0.9874"

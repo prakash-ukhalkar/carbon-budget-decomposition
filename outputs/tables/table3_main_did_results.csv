@@ -1,0 +1,9 @@
+outcome,control_group,spec,att,se,pvalue
+Carbon intensity growth,notyettreated,Unconditional PT,-0.005385819022400114,0.013608806608344333,0.6922822116002332
+Carbon intensity growth,nevertreated,Unconditional PT,-0.0038399740739156656,0.015126895561465853,0.799610849597167
+Carbon intensity growth,notyettreated,Conditional PT,-0.01255919140853853,0.01756901063602967,0.4747022928753708
+Carbon intensity growth,nevertreated,Conditional PT,-0.002533684044891824,0.04366606927284227,0.9537294377720895
+Energy intensity growth,notyettreated,Unconditional PT,-0.020934317154218646,0.014031671018644264,0.1357166336167268
+Energy intensity growth,nevertreated,Unconditional PT,-0.02225348102780288,0.014297884599934,0.11960879291595172
+Energy intensity growth,notyettreated,Conditional PT,-0.06553824517396706,0.03836279071202717,0.08756575539374811
+Energy intensity growth,nevertreated,Conditional PT,-0.08251204724376666,0.06705569202938845,0.21850982542022024

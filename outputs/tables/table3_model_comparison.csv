@@ -1,3 +1,0 @@
-Method,Train R²,Test R²,Train RMSE,Test RMSE,N (Train),N (Test),Features
-OLS (Fixed Effects),0.4848,0.4848,0.049023,0.049023,2177,0,13
-XGBoost (Cross-Validated),0.5892,0.5268,0.041917,0.051237,1645,532,13
