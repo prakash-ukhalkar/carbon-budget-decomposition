@@ -3,6 +3,7 @@
 [![Author](https://img.shields.io/badge/Author-Prakash%20Ukhalkar-blue?style=flat-square&logo=github)](https://github.com/prakash-ukhalkar)
 [![Python Version](https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Method](https://img.shields.io/badge/Method-Staggered%20DiD%20%7C%20Kaya%20%7C%20SCM-brightgreen?style=flat-square)](REPLICATION.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24826004.svg)](https://doi.org/10.5281/zenodo.24826004)
 
 **Carbon pricing and the Kaya channels: A causal decomposition with negative-control outcomes**
 
@@ -38,6 +39,13 @@ The population and affluence channels also serve as **negative-control outcomes*
 | `tests/test_v2_did.py` | Estimator validation and additivity tests |
 | `data/raw/` | Archived public inputs (with checksums) |
 | `outputs/v2/` | All tables (CSV) and figures (PNG/PDF) |
+
+## How to cite
+
+> Ukhalkar, P., Hingane, S. (2026). *Carbon pricing and the Kaya channels: Replication package* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24826004
+
+Archived replication package (all versions): https://doi.org/10.5281/zenodo.24826003  
+Source code: https://github.com/prakash-ukhalkar/carbon-pricing-kaya-channels
 
 ## Licence
 
