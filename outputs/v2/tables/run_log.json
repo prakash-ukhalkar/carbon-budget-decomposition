@@ -1,0 +1,16 @@
+{
+  "decomposition_sample": {
+    "countries": 74,
+    "obs": 3493,
+    "years": [
+      1971,
+      2022
+    ],
+    "adopters": 40,
+    "never_treated": 34,
+    "high_income_comparison_units": 9,
+    "max_identity_residual": 6.699502064222429e-15
+  },
+  "additivity_check": 7.632783294297951e-17,
+  "additivity_check_CY": 0.0
+}

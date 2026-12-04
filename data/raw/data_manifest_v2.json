@@ -1,0 +1,8 @@
+{
+  "data/raw/owid/owid-co2-data.csv": "7f78e2b218ce4bb8c538bbec04fdc9a7982e8d40bff972e650df603899edd5f6",
+  "data/raw/owid/owid-energy-data.csv": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+  "data/raw/world_bank/wdi_long.csv": "f39d86e4989081e3e4f1d6108cc9ab107f73845a04585c446e85a5df57251e30",
+  "data/raw/world_bank/wgidataset_with_sourcedata-2025.xlsx": "25a2f9eabb90b0092973392c0b31571aa58b691cc5786292e504b52f693e1eb8",
+  "data/raw/wdi/wdi_sector_emissions.csv": "0f98b7963c72d1b83d8866f0f723760023d4688704ac60f3b7b2c67da9a4b0f9",
+  "data/raw/carbon_pricing/_dataset/data/CO2/national/*.csv": "201 files; combined sha256 60ee9c41e40fa968c65931f2e23fa00452380be15546e98f56b3e59f31711959"
+}

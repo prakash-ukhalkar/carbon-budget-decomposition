@@ -1,47 +1,14 @@
+"""Loader for the World Bank Worldwide Governance Indicators (descriptive covariates only)."""
 import pandas as pd
 from pathlib import Path
 
-def get_project_root() -> Path:
-    return Path(__file__).resolve().parent.parent
 
 def get_data_dir() -> Path:
-    return get_project_root() / "data"
+    return Path(__file__).resolve().parent.parent / "data"
 
-def check_raw_files() -> bool:
-    raw_dir = get_data_dir() / "raw"
-    files = [
-        raw_dir / "owid" / "owid-co2-data.csv",
-        raw_dir / "owid" / "owid-energy-data.csv",
-        raw_dir / "world_bank" / "wb_indicators.csv",
-        raw_dir / "world_bank" / "wgidataset_with_sourcedata-2025.xlsx",
-        raw_dir / "carbon_pricing" / "_dataset" / "data" / "CO2" / "national",
-    ]
-    all_exist = True
-    for f in files:
-        if not f.exists():
-            print(f"Missing raw file/dir: {f}")
-            all_exist = False
-    return all_exist
-
-def load_raw_co2() -> pd.DataFrame:
-    p = get_data_dir() / "raw" / "owid" / "owid-co2-data.csv"
-    if not p.exists():
-        raise FileNotFoundError(f"Raw CO2 data not found at {p}")
-    return pd.read_csv(p)
-
-def load_raw_energy() -> pd.DataFrame:
-    p = get_data_dir() / "raw" / "owid" / "owid-energy-data.csv"
-    if not p.exists():
-        raise FileNotFoundError(f"Raw Energy data not found at {p}")
-    return pd.read_csv(p)
-
-def load_raw_wb() -> pd.DataFrame:
-    p = get_data_dir() / "raw" / "world_bank" / "wb_indicators.csv"
-    if not p.exists():
-        raise FileNotFoundError(f"Raw WB indicators not found at {p}")
-    return pd.read_csv(p)
 
 def load_raw_wgi() -> pd.DataFrame:
+    """Return WGI governance estimates as a long iso3-year panel."""
     p = get_data_dir() / "raw" / "world_bank" / "wgidataset_with_sourcedata-2025.xlsx"
     if not p.exists():
         raise FileNotFoundError(f"Raw WGI data not found at {p}")
