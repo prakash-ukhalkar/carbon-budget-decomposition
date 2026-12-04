@@ -2,6 +2,9 @@
 
 **Study:** *Carbon pricing and the Kaya channels: A causal decomposition with negative-control outcomes*
 
+**Archived package:** Zenodo, https://doi.org/10.5281/zenodo.24826004 (v1.0.0)  
+**Source code:** https://github.com/prakash-ukhalkar/carbon-pricing-kaya-channels
+
 This package reproduces every table, figure and number in the study
 with a single command. No interactive software is used. All code is plain Python scripts.
 
